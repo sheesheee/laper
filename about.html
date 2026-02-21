@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | MindForge</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="icon.png">
+</head>
+<body>
+
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="learn/learn.html" data-i18n="navLearn">Learn</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="resources.html" data-i18n="navResources">Resources</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="about-hero container">
+  <h1 data-i18n="aboutHeroTitle">
+    Building Clear Minds in a Noisy World
+  </h1>
+  <p data-i18n="aboutHeroDesc">
+    MindForge is a modern learning platform designed to help individuals
+    think critically, challenge assumptions, and navigate information with confidence.
+  </p>
+</section>
+
+<!-- MISSION -->
+<section class="about-section container">
+  <div class="about-grid">
+
+    <div class="about-card">
+      <h3 data-i18n="aboutMissionTitle">Our Mission</h3>
+      <p data-i18n="aboutMissionDesc">
+        To empower people with structured thinking frameworks that
+        improve decision-making in everyday life.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3 data-i18n="aboutWhyTitle">Why It Matters</h3>
+      <p data-i18n="aboutWhyDesc">
+        In the age of algorithms, misinformation, and cognitive overload,
+        clarity has become a competitive advantage.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3 data-i18n="aboutApproachTitle">Our Approach</h3>
+      <p data-i18n="aboutApproachDesc">
+        We combine logic, psychology, and media literacy into
+        simple, practical modules designed for real-world use.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="about-values container">
+  <h2 data-i18n="aboutCoreTitle">Core Principles</h2>
+
+  <div class="values-grid">
+    <div class="value-item" data-i18n="value1">Clarity Over Noise</div>
+    <div class="value-item" data-i18n="value2">Logic Over Emotion</div>
+    <div class="value-item" data-i18n="value3">Evidence Over Opinion</div>
+    <div class="value-item" data-i18n="value4">Reflection Over Reaction</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="about-cta container">
+  <h2 data-i18n="aboutCtaTitle">Ready to Think Differently?</h2>
+  <a href="learn/learn.html" class="btn-primary" data-i18n="aboutCtaBtn">
+    Start Learning
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+      <p data-i18n="footerPartner">Partner With Us</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+      <p data-i18n="footerContact">Contact</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">
+    © 2026 MindForge. Think Clearly.
+  </p>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

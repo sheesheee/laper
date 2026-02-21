@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | MindForge</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="icon.png">
+</head>
+<body>
+
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="learn/learn.html" data-i18n="navLearn">Learn</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="resources.html" data-i18n="navResources">Resources</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="contact-hero container">
+  <h1 data-i18n="contactHeroTitle">
+    Let’s Build Clearer Thinking Together
+  </h1>
+  <p data-i18n="contactHeroDesc">
+    Whether you're an educator, student, or organization,
+    we’re open to collaboration and feedback.
+  </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section container">
+
+  <div class="contact-grid">
+
+    <!-- LEFT INFO -->
+    <div class="contact-info">
+      <h3 data-i18n="contactGetTitle">Get in Touch</h3>
+      <p data-i18n="contactGetDesc">
+        MindForge is designed to empower better thinking.
+        If you have ideas, feedback, or partnership inquiries,
+        we’d love to hear from you.
+      </p>
+
+      <div class="contact-details">
+        <p>Email: dimasajipratama69@gmail.com</p>
+        <p data-i18n="contactLocation">Location: Digital Platform</p>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="contact-form">
+      <form>
+        <input type="text"
+               placeholder="Your Name"
+               data-i18n-placeholder="contactName"
+               required>
+
+        <input type="email"
+               placeholder="Your Email"
+               data-i18n-placeholder="contactEmail"
+               required>
+
+        <textarea rows="5"
+                  placeholder="Your Message"
+                  data-i18n-placeholder="contactMessage"
+                  required></textarea>
+
+        <button type="submit"
+                class="btn-primary"
+                data-i18n="contactBtn">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+      <p data-i18n="footerPartner">Partner With Us</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+      <p data-i18n="footerContact">Contact</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">
+    © 2026 MindForge. Think Clearly.
+  </p>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindForge</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="icon.png">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="learn/learn.html" data-i18n="navLearn">Learn</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="resources.html" data-i18n="navResources">Resources</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero container">
+
+  <div class="hero-left">
+    <h1 data-i18n="heroTitle">
+      Think Clearly. Decide Wisely.
+    </h1>
+
+    <p data-i18n="heroDesc">
+      Because information is everywhere. Clarity is rare.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="about.html" class="btn-secondary" data-i18n="heroButton">
+        Why MindForge?
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="aset/hero.png" class="hero-img">
+  </div>
+
+</section>
+
+<!-- WHAT IS -->
+<section class="what container">
+
+  <div class="what-left">
+    <h2 class="section-title" data-i18n="whatTitle">
+      What Is Critical Thinking?
+    </h2>
+
+    <p class="section-desc" data-i18n="whatDesc">
+      Critical thinking is the ability to analyze information objectively, question assumptions, and form conclusions based on logic rather than emotion.
+    </p>
+
+    <ul class="what-points">
+      <li data-i18n="point1">Analyze information before reacting</li>
+      <li data-i18n="point2">Separate fact from opinion</li>
+      <li data-i18n="point3">Recognize cognitive bias</li>
+      <li data-i18n="point4">Make evidence-based decisions</li>
+    </ul>
+  </div>
+
+  <div class="what-right">
+    <div class="insight-card">
+      <h3 data-i18n="emotionTitle">Emotion</h3>
+      <p data-i18n="emotionDesc">Fast, instinctive, reactive.</p>
+    </div>
+
+    <div class="insight-card highlight">
+      <h3 data-i18n="criticalTitle">Critical Thinking</h3>
+      <p data-i18n="criticalDesc">Slow, analytical, structured.</p>
+    </div>
+
+    <div class="insight-card">
+      <h3 data-i18n="infoTitle">Information</h3>
+      <p data-i18n="infoDesc">Abundant, noisy, overwhelming.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY IT MATTERS -->
+<section class="why container">
+  <div class="why-header center">
+    <h2 data-i18n="whyTitle">Why Critical Thinking Matters</h2>
+    <p data-i18n="whyDesc">
+      In a world flooded with information, clarity becomes your advantage.
+    </p>
+  </div>
+
+  <div class="why-cards">
+    <div class="why-card">
+      <h3 data-i18n="whyCard1Title">Think Critically</h3>
+      <p data-i18n="whyCard1Desc">
+        Filter information before reacting. Analyze before accepting.
+      </p>
+    </div>
+
+    <div class="why-card highlight">
+      <h3 data-i18n="whyCard2Title">Stay Rational</h3>
+      <p data-i18n="whyCard2Desc">
+        Separate emotion from evidence. Question assumptions calmly.
+      </p>
+    </div>
+
+    <div class="why-card">
+      <h3 data-i18n="whyCard3Title">Decide Wisely</h3>
+      <p data-i18n="whyCard3Desc">
+        Make decisions based on logic, not impulse.
+      </p>
+    </div>
+  </div>
+
+  <div class="why-cta center">
+    <a href="learn/learn.html" class="btn-primary" data-i18n="exploreBtn">
+      Explore the Platform
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+      <p data-i18n="footerPartner">Partner With Us</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+      <p data-i18n="footerContact">Contact</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">
+    © 2026 MindForge. Think Clearly.
+  </p>
+
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

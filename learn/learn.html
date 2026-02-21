@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn | MindForge</title>
+
+  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="../icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../icon.png">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="../aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" data-i18n="navHome">Home</a>
+      <a href="learn.html" data-i18n="navLearn">Learn</a>
+      <a href="../about.html" data-i18n="navAbout">About</a>
+      <a href="../resources.html" data-i18n="navResources">Resources</a>
+      <a href="../contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= LEARN HERO ================= -->
+<section class="learn-hero container">
+  <div class="learn-hero-content">
+    <h1 data-i18n="learnHeroTitle">
+      Master the Art of Critical Thinking
+    </h1>
+    <p data-i18n="learnHeroDesc">
+      Structured lessons designed to sharpen your logic,
+      challenge assumptions, and strengthen decision-making skills.
+    </p>
+  </div>
+</section>
+
+<!-- ================= MAIN LEARNING SECTION ================= -->
+<section class="learn-section container">
+  <div class="learn-cards">
+
+    <div class="learn-card">
+      <img src="../aset/Logical Fallacies.png" alt="Logical Fallacies">
+      <h3 data-i18n="lfTitle">Logical Fallacies</h3>
+      <p data-i18n="lfDesc">
+        Identify flawed reasoning patterns and protect yourself
+        from manipulation tactics.
+      </p>
+      <a href="logical-fallacies.html" class="btn-primary small" data-i18n="startLearning">
+        Start Learning
+      </a>
+    </div>
+
+    <div class="learn-card">
+      <img src="../aset/Cognitive Biases.png" alt="Cognitive Biases">
+      <h3 data-i18n="cbTitle">Cognitive Biases</h3>
+      <p data-i18n="cbDesc">
+        Understand mental shortcuts that distort your perception
+        and influence decisions.
+      </p>
+      <a href="cognitive-biases.html" class="btn-secondary small" data-i18n="startLearning">
+        Start Learning
+      </a>
+    </div>
+
+    <div class="learn-card">
+      <img src="../aset/Media Literacy.png" alt="Media Literacy">
+      <h3 data-i18n="mlTitle">Media Literacy</h3>
+      <p data-i18n="mlDesc">
+        Evaluate information critically in the digital age
+        and separate fact from noise.
+      </p>
+      <a href="media-literacy.html" class="btn-primary small" data-i18n="startLearning">
+        Start Learning
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="how container">
+  <div class="how-header center">
+    <h2 data-i18n="howTitle">How It Works</h2>
+    <p data-i18n="howDesc">A structured path to becoming a clearer thinker.</p>
+  </div>
+
+  <div class="how-steps">
+    <div class="how-step">
+      <h3 data-i18n="step1Title">1. Learn the Concept</h3>
+      <p data-i18n="step1Desc">Understand theory with practical explanations.</p>
+    </div>
+
+    <div class="how-step">
+      <h3 data-i18n="step2Title">2. Analyze Real Cases</h3>
+      <p data-i18n="step2Desc">Apply logic to real-world scenarios.</p>
+    </div>
+
+    <div class="how-step">
+      <h3 data-i18n="step3Title">3. Test Your Thinking</h3>
+      <p data-i18n="step3Desc">Take quizzes and challenge your reasoning skills.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+      <p data-i18n="footerPartner">Partner With Us</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+      <p data-i18n="footerContact">Contact</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">
+    © 2026 MindForge. Think Clearly.
+  </p>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="../script.js"></script>
+</body>
+</html>

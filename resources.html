@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | MindForge</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="icon.png">
+</head>
+<body>
+
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="learn/learn.html" data-i18n="navLearn">Learn</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="resources.html" data-i18n="navResources">Resources</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="resources-hero container">
+  <h1 data-i18n="resourcesHeroTitle">
+    Curated Resources for Independent Thinkers
+  </h1>
+  <p data-i18n="resourcesHeroDesc">
+    Expand your knowledge with carefully selected materials
+    designed to strengthen analytical and critical reasoning skills.
+  </p>
+</section>
+
+<!-- RESOURCE GRID -->
+<section class="resources-grid container">
+
+  <div class="resource-card">
+    <h3 data-i18n="resourcesReadingTitle">📚 Recommended Reading</h3>
+    <ul>
+      <li data-i18n="book1">Thinking, Fast and Slow — Daniel Kahneman</li>
+      <li data-i18n="book2">The Demon-Haunted World — Carl Sagan</li>
+      <li data-i18n="book3">Factfulness — Hans Rosling</li>
+    </ul>
+  </div>
+
+  <div class="resource-card">
+    <h3 data-i18n="resourcesFrameworkTitle">🧠 Research & Frameworks</h3>
+    <ul>
+      <li data-i18n="framework1">Bloom’s Taxonomy</li>
+      <li data-i18n="framework2">Cognitive Bias Codex</li>
+      <li data-i18n="framework3">CRAAP Test (Source Evaluation)</li>
+    </ul>
+  </div>
+
+  <div class="resource-card">
+    <h3 data-i18n="resourcesToolsTitle">🛠 Practical Tools</h3>
+    <ul>
+      <li data-i18n="tool1">Fact-checking checklist</li>
+      <li data-i18n="tool2">Argument structure template</li>
+      <li data-i18n="tool3">Bias self-assessment sheet</li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+      <p data-i18n="footerPartner">Partner With Us</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+      <p data-i18n="footerContact">Contact</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">
+    © 2026 MindForge. Think Clearly.
+  </p>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

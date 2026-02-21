@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logical Fallacies | MindForge</title>
+
+  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="../icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../icon.png">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="../aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" data-i18n="navHome">Home</a>
+      <a href="learn.html" data-i18n="navLearn">Learn</a>
+      <a href="../about.html" data-i18n="navAbout">About</a>
+      <a href="../resources.html" data-i18n="navResources">Resources</a>
+      <a href="../contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="module-hero container">
+  <h1 data-i18n="lfTitle">Logical Fallacies</h1>
+  <p data-i18n="lfDesc">
+    Learn to identify flawed reasoning and protect yourself from manipulation.
+  </p>
+</section>
+
+<!-- INTRO -->
+<section class="module-intro container">
+  <h2 data-i18n="lfIntroTitle">What Is a Logical Fallacy?</h2>
+  <p data-i18n="lfIntroDesc">
+    A logical fallacy is an error in reasoning that weakens an argument.
+    It may appear convincing, but it lacks sound logic.
+  </p>
+</section>
+
+<!-- FALLACY LIST -->
+<section class="fallacy-grid container">
+
+  <div class="fallacy-card">
+    <h3 data-i18n="lfTitle1">Ad Hominem</h3>
+    <p data-i18n="lf1">Attacking the person instead of the argument.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="lfTitle2">Straw Man</h3>
+    <p data-i18n="lf2">Misrepresenting someone’s argument to make it easier to attack.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="lfTitle3">False Dilemma</h3>
+    <p data-i18n="lf3">Presenting only two options when more exist.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="lfTitle4">Slippery Slope</h3>
+    <p data-i18n="lf4">Assuming one step will lead to extreme consequences.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="lfTitle5">Appeal to Authority</h3>
+    <p data-i18n="lf5">Claiming something is true because an authority says so.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="lfTitle6">Bandwagon</h3>
+    <p data-i18n="lf6">Assuming something is true because many people believe it.</p>
+  </div>
+
+</section>
+
+<!-- NEXT BUTTON -->
+<section class="module-navigation container">
+
+  <div class="nav-prev disabled">
+    <span data-i18n="prevLabel">← Previous</span>
+    <p data-i18n="prevIntro">Introduction</p>
+  </div>
+
+  <div class="nav-next">
+    <span data-i18n="nextLabel">Next →</span>
+    <p data-i18n="nextBias">Cognitive Biases</p>
+    <a href="cognitive-biases.html"></a>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+    </div>
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">
+    © 2026 MindForge. Think Clearly.
+  </p>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="../script.js"></script>
+</body>
+</html>

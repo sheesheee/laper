@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cognitive Biases | MindForge</title>
+  
+  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="../icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../icon.png">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="../aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" data-i18n="navHome">Home</a>
+      <a href="learn.html" data-i18n="navLearn">Learn</a>
+      <a href="../about.html" data-i18n="navAbout">About</a>
+      <a href="../resources.html" data-i18n="navResources">Resources</a>
+      <a href="../contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="learn-hero container">
+  <h1 data-i18n="cbHeroTitle">Cognitive Biases</h1>
+  <p data-i18n="cbHeroDesc">
+    Your brain is powerful, but not neutral.
+    Cognitive biases are mental shortcuts that can distort judgment.
+  </p>
+</section>
+
+<!-- CONTENT -->
+<section class="bias-grid container">
+
+  <div class="bias-card blue">
+    <h3 data-i18n="cb1Title">Confirmation Bias</h3>
+    <p data-i18n="cb1Desc">Favoring information that confirms your existing beliefs.</p>
+  </div>
+
+  <div class="bias-card pink">
+    <h3 data-i18n="cb2Title">Anchoring Bias</h3>
+    <p data-i18n="cb2Desc">Relying too heavily on the first piece of information you receive.</p>
+  </div>
+
+  <div class="bias-card blue">
+    <h3 data-i18n="cb3Title">Availability Heuristic</h3>
+    <p data-i18n="cb3Desc">Judging probability based on how easily examples come to mind.</p>
+  </div>
+
+  <div class="bias-card pink">
+    <h3 data-i18n="cb4Title">Overconfidence Bias</h3>
+    <p data-i18n="cb4Desc">Overestimating your knowledge or ability.</p>
+  </div>
+
+  <div class="bias-card blue">
+    <h3 data-i18n="cb5Title">Halo Effect</h3>
+    <p data-i18n="cb5Desc">Letting one positive trait influence overall perception.</p>
+  </div>
+
+  <div class="bias-card pink">
+    <h3 data-i18n="cb6Title">Bandwagon Effect</h3>
+    <p data-i18n="cb6Desc">Believing something because many others do.</p>
+  </div>
+
+</section>
+
+<!-- NEXT CTA -->
+<section class="module-navigation container">
+
+  <div class="nav-prev">
+    <span data-i18n="prevLabel">← Previous</span>
+    <p data-i18n="prevFallacies">Logical Fallacies</p>
+    <a href="logical-fallacies.html"></a>
+  </div>
+
+  <div class="nav-next">
+    <span data-i18n="nextLabel">Next →</span>
+    <p data-i18n="nextMedia">Media Literacy</p>
+    <a href="media-literacy.html"></a>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+    </div>
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">
+    © 2026 MindForge. Think Clearly.
+  </p>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="../script.js"></script>
+</body>
+</html>

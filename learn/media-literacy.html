@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Literacy | MindForge</title>
+  
+  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="512x512" href="../icon.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../icon.png">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav-wrapper">
+  <div class="nav container">
+
+    <div class="logo">
+      <img src="../aset/logo.png" class="logo-img">
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="../index.html" data-i18n="navHome">Home</a>
+      <a href="learn.html" data-i18n="navLearn">Learn</a>
+      <a href="../about.html" data-i18n="navAbout">About</a>
+      <a href="../resources.html" data-i18n="navResources">Resources</a>
+      <a href="../contact.html" data-i18n="navContact">Contact</a>
+
+      <button id="langToggle" class="lang">ID</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="learn-hero container">
+  <h1 data-i18n="mlHeroTitle">Media Literacy</h1>
+  <p data-i18n="mlHeroDesc">
+    In a world flooded with information, clarity is power.
+    Learn to evaluate sources, detect manipulation, and think independently.
+  </p>
+</section>
+
+<!-- CONTENT -->
+<section class="fallacy-grid container">
+
+  <div class="fallacy-card">
+    <h3 data-i18n="ml1Title">Source Evaluation</h3>
+    <p data-i18n="ml1Desc">Check credibility, authority, and evidence behind information.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="ml2Title">Detecting Misinformation</h3>
+    <p data-i18n="ml2Desc">Recognize false claims, fake news, and emotional manipulation.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="ml3Title">Headline Bias</h3>
+    <p data-i18n="ml3Desc">Understand how wording influences perception before facts are read.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="ml4Title">Algorithm Awareness</h3>
+    <p data-i18n="ml4Desc">Know how social platforms curate what you see.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="ml5Title">Fact vs Opinion</h3>
+    <p data-i18n="ml5Desc">Separate objective data from subjective interpretation.</p>
+  </div>
+
+  <div class="fallacy-card">
+    <h3 data-i18n="ml6Title">Context Matters</h3>
+    <p data-i18n="ml6Desc">Information without context can mislead and distort reality.</p>
+  </div>
+
+</section>
+
+<!-- MODULE NAVIGATION -->
+<section class="module-navigation container">
+
+  <div class="nav-prev">
+    <span data-i18n="prevLabel">← Previous</span>
+    <p data-i18n="prevBias">Cognitive Biases</p>
+    <a href="cognitive-biases.html"></a>
+  </div>
+
+  <div class="nav-next disabled">
+    <span data-i18n="nextLabel">Next →</span>
+    <p data-i18n="courseComplete">Course Complete</p>
+    <a href="quiz.html"></a>
+  </div>
+
+</section>
+
+<footer class="footer container">
+  <div class="footer-grid">
+    <div>
+      <h4 data-i18n="footerHelp">Help Us Improve</h4>
+      <p data-i18n="footerSuggest">Suggest a Topic</p>
+      <p data-i18n="footerReport">Report Bias Example</p>
+      <p data-i18n="footerFeedback">Give Platform Feedback</p>
+    </div>
+    <div>
+      <h4 data-i18n="footerResources">Resources</h4>
+      <p data-i18n="footerEducators">For Educators</p>
+      <p data-i18n="footerStudents">For Students</p>
+      <p data-i18n="footerLibrary">Research Library</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3 data-i18n="newsletterTitle">Contribute to Clearer Thinking</h3>
+    <form id="newsletterForm">
+    <input type="email" placeholder="Enter your email" data-i18n-placeholder="emailPlaceholder">
+    <button type="submit" class="btn-secondary" data-i18n="newsletterBtn">Stay Informed</button>
+    </form>
+  </div>
+
+  <p data-i18n="footerCopyright">© 2026 MindForge. Think Clearly.</p>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<script src="../script.js"></script>
+</body>
+</html>
